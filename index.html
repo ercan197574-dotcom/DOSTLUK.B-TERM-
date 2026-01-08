@@ -1,0 +1,441 @@
+<button id="btn" onclick="basla()" style="padding:20px 20px; font-size:18px;">
+  şarkı linki 
+</button>
+
+<script>
+let sure = 5;        // saniye
+let kalan = sure;
+
+// 🔗 SENİN LİNKİN
+let link = "https://youtu.be/wKMABHxoxX0?si=hb1iHsr9wxU96Epk";
+
+function basla() {
+  const btn = document.getElementById("btn");
+  btn.disabled = true;
+
+  const timer = setInterval(() => {
+    const yuzde = Math.round(((sure - kalan) / sure) * 100);
+    btn.innerText = "Yükleniyor... " + yuzde + "%";
+
+    kalan--;
+
+    if (kalan < 0) {
+      clearInterval(timer);
+      btn.innerText = "Yönlendiriliyor...";
+      window.location.href = link;
+    }
+  }, 1000);
+}
+</script>
+
+<div id="isim"><title> TUĞÇE SARAÇ</title></div>
+<meta charset="UTF-8">
+<title>Saat</title>
+
+<style>
+  body {
+    background: black
+    color: white;
+    text-align: center;
+    font-family: Arial;
+    margin-top: 1vh;
+  }
+
+  /* SADECE İSİM RENKLİ */
+  #isim {
+    font-size: 32px;
+    font-weight: bold;
+    background: linear-gradient(90deg, red, yellow, lime, cyan, blue);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 20px;
+  }
+
+  #saat { font-size: 50px; }
+  #gun { font-size: 28px; }
+  #tarih { font-size: 24px; color: gray; }
+</style>
+</head>
+
+<body>
+
+<div id="isim">TUĞÇE SARAÇ</div>
+<div id="saat">00:00:00</div>
+<div id="gun">---</div>
+<div id="tarih">--/--/----</div>
+
+<script>
+setInterval(function () {
+  const z = new Date();
+  const gunler = ["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+
+  document.getElementById("saat").innerText =
+    String(z.getHours()).padStart(2,"0") + ":" +
+    String(z.getMinutes()).padStart(2,"0") + ":" +
+    String(z.getSeconds()).padStart(2,"0");
+
+  document.getElementById("gun").innerText = gunler[z.getDay()];
+
+  document.getElementById("tarih").innerText =
+    String(z.getDate()).padStart(2,"0") + "/" +
+    String(z.getMonth()+1).padStart(2,"0") + "/" +
+    z.getFullYear();
+}, 1000);
+</script>
+
+
+<input type="YASİN color" name="val" id="blu" value="HOŞGELDİN KARDEŞİM" />
+<div id="isim"><h1"YASİN ARSLAN">TUĞÇE SARAÇ BURA SANA YAPILDI</h1></h1></div>
+<h1>ERCAN ARSLAN TARAFINDAN YAPILDI BURA</h1>
+
+
+<div id="isim"><h2>TUĞÇE</h2></h2></div>
+
+<button onclick="window.open('https://youtu.be/5_VvVe2_Hvo?si=KM2DwhjFLlmoVRUK', '_blank')" 
+        style="position: fixed; bottom: 20px; left: 20px; padding: 8px 12px; font-size: 12px; border-radius: 5px; background-color: #ff0000; color: white; border: none; cursor: pointer;">
+  fim izleye bilirsin 
+</button>
+
+
+<h2>bırak intikam almayı kimin ne hali varsa görsün</h2>
+
+<h1>MİLLETE BULAŞMA KARDES BIRAK KİMLE KİM SEVGİLİ OLURSA OLSUN </h1>
+
+
+
+
+
+
+<button onclick="window.open('https://youtu.be/G5-UZvRWsdg?si=gmoRFLvvX9V8rfiV', '_blank')" 
+        style="position: fixed; bottom: 20px; right: 20px; padding: 8px 12px; font-size: 12px; border-radius: 5px; background-color: #FF00FF; color: white; border: none; cursor: pointer;">
+  şarkı dinleye bilirsin
+</button>
+
+  <div>Sena yı bırak amk sal gitsin ne hali varsa görsün <h7
+  
+  
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Otomatik Galeri</title>
+
+<style>
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: black
+    overflow: hidden;
+}
+
+.slider {
+    position: relative;
+    width: 70%;
+    height: 70%;
+}
+
+.slider img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 70%;
+    max-height: 70%;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slider img.active {
+    opacity: 1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="slider">
+    <img src="foto.jpg" class="active">
+    <img src="foto1.jpg">
+</div>
+
+<script>
+let images = document.querySelectorAll(".slider img");
+let index = 0;
+
+setInterval(() => {
+    images[index].classList.remove("active");
+    index = (index + 1) % images.length;
+    images[index].classList.add("active");
+}, 3000); // 3 saniyede bir değişir
+</script>
+
+</body>
+</html>
+
+  <a href="https://www.instagram.com/ercan_arslan.2006?igsh=MXhhZGdsbXB3M3cwbw==">INSTAGRAM</a>
+  
+
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Otomatik Galeri</title>
+
+<style>
+html, body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    background: black
+    overflow: hidden;
+}
+
+.slider {
+    position: relative;
+    width: 70%;
+    height: 70%;
+}
+
+.slider img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 70%;
+    max-height: 70%;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slider img.active {
+    opacity: 1;
+}
+</style>
+</head>
+
+<body>
+
+<div class="slider">
+    <img src="foto.jpg" class="active">
+    <img src="foto1.jpg">
+     <img src="foto3.jpg">
+</div>
+
+<script>
+let images = document.querySelectorAll(".slider img");
+let index = 0;
+
+setInterval(() => {
+    images[index].classList.remove("active");
+    index = (index + 1) % images.length;
+    images[index].classList.add("active");
+}, 3000); // 3 saniyede bir değişir
+</script>
+
+</body>
+</html>
+
+<!-- Mini müzik Penceresi -->
+<div style="
+position: fixed;
+top: 20px;
+right: 20px;
+width: 220px;
+height: 125px;
+background: black;
+border-radius: 8px;
+overflow: hidden;
+z-index: 9999;
+">
+  <iframe
+    width="220"
+    height="200"
+    src="https://www.youtube.com/embed/G5-UZvRWsdg"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- Video Panel -->
+<div id="videoPanel" style="
+position: fixed;
+top: 20px;
+right: 20px;
+width: 220px;
+height: 150px;
+background: #000;
+border-radius: 8px;
+overflow: hidden;
+z-index: 900
+">
+
+  <!-- Kontrol Çubuğu -->
+  <div onclick="toggleSize()" style="
+    height: 24px;
+    background: #111;
+    color: white;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    padding-left: 8px;
+    cursor: pointer;
+  ">
+    ⬍ müzik paneli 
+  </div>
+
+  <!-- müzik -->
+  <iframe
+    id="videoFrame"
+    width="50%"
+    height="10%"
+    src="https://www.youtube.com/embed/G5-UZvRWsdg"
+    frameborder="0"
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
+
+</div>
+
+<script>
+let small = true;
+
+function toggleSize() {
+  const panel = document.getElementById("videoPanel");
+
+  if (small) {
+    panel.style.width = "90%";
+    panel.style.height = "70%";
+    panel.style.top = "15%";
+    panel.style.right = "5%";
+  } else {
+    panel.style.width = "220px";
+    panel.style.height = "200px";
+    panel.style.top = "50px";
+    panel.style.right = "50px";
+  }
+
+  small = !small;
+}
+</script>
+
+<!-- GUNDEM PANEL -->
+<div id="gundemPanel" style="
+position: fixed;
+top: 50%;
+left: 10px;
+transform: translateY(-50%);
+width: 220px;
+height: 150px;
+background: #000;
+border-radius: 8px;
+overflow: hidden;
+z-index: 9999;
+">
+
+  <!-- ÜST ÇUBUK -->
+  <div onmousedown="dragStart(event, 'gundemPanel')" style="
+    height: 26px;
+    background: #111;
+    color: white;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8px;
+    cursor: move;
+  ">
+    FİLM PENCERESİ 
+    <span onclick="closePanel('gundemPanel')" style="cursor:pointer;">❌</span>
+  </div>
+
+  <iframe
+    width="100%"
+    height="100%"
+    src="https://www.youtube.com/embed/5_VvVe2_Hvo"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+</div>
+
+  <iframe
+    width="100%"
+    height="50%"
+    src="https://www.youtube.com/embed/5_VvVe2_Hvo"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<iframe
+    width="100%"
+    height="50%"
+    src="https://www.youtube.com/embed/G5-UZvRWsdg"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+
+</div>
+
+
+  
+
+
+<script>
+let gundemSmall = true;
+
+function toggleGundem() {
+  const panel = document.getElementById("gundemPanel");
+
+  if (gundemSmall) {
+    panel.style.width = "9%";
+    panel.style.height = "7%";
+    panel.style.top = "15%";
+    panel.style.left = "5%";
+  } else {
+    panel.style.width = "20px";
+    panel.style.height = "150px";
+    panel.style.top = "20px";
+    panel.style.left = "20px";
+  }
+
+  gundemSmall = !gundemSmall;
+}
+</script>
+
+
+
+<div id="gundemPanel" style="
+position: fixed;
+top: 50%;
+left: 10px;
+transform: translateY(-50%);
+width: 220px;
+height: 150px;
+background: #000;
+border-radius: 8px;
+overflow: hidden;
+z-index: 9999;
+">
+
+  
+  <div onmousedown="dragStart(event, 'gundemPanel')" style="
+    height: 26px;
+    background: #111;
+    color: white;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 8px;
+    cursor: move;
+  ">
+  FİLM PANLEli
+    <span onclick="closePanel('gundemPanel')" style="cursor:pointer;">❌kapatma tuşu</span>
+  </div>
+
+
